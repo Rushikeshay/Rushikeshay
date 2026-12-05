@@ -3,9 +3,9 @@
 
 ## Currently: Applied Data Fellow with the Cook County's Bureau of Economic Development 
 
-**Master of Public Policy @UChicago** with Specialization in Data Analytics • Pearson Fellow
-**B.A. in Quantitative Economics and Political Science with a minor in International Relations from @St. Olaf College** • Davis Scholar
-**United Word College in Mostar, Bosnia and Herzegovina** 
+**Master of Public Policy @UChicago** with Specialization in Data Analytics • Pearson Fellow  
+**B.A. in Quantitative Economics and Political Science with a minor in International Relations from @St. Olaf College** • Davis Scholar  
+**United Word College in Mostar, Bosnia and Herzegovina**
 
 **Recent Work:** DIME World Bank Group; Cook County Assessor's Office Chicago; UNDP Data, AI, and Innovation Intern; Busara Center for Behavioral Economics Intern; Research Assistant (UChicago)
 
