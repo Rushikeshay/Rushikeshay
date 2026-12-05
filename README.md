@@ -4,20 +4,21 @@
 ## 🎓 Currently: Applied Data Fellow with the Cook County's Bureau of Economic Development 
 
 **Master of Public Policy @UChicago** with Specialization in Data Analytics • Pearson Fellow
+**B.A. in Quantitative Economics and Political Science with a minor in International Relations from @St. Olaf College
+**United Word College - Mostar, Bosnia and Herzegovina. 
 
 **Recent Work:** DIME World Bank Group; Cook County Assessor's Office Chicago; UNDP Data, AI, and Innovation Intern; Busara Center for Behavioral Economics Intern; Research Assistant (UChicago)
 
-My journey in applied economics and policy analysis started at St. Olaf College and deepened during my time analyzing Medicare data at Acumen LLC, where I uncovered $500M in cost savings for CMS. At the Harris School, I focus on the intersection of quantitative methods and real-world policy problems—from energy economics to democratic institutions to financial inclusion.
+My journey in applied economics and policy analysis started at St. Olaf College and deepened during my time analyzing Medicare data at Acumen LLC, where I uncovered $500M in cost savings for CMS. At the Harris School, I focused on the applying of causal inference methods on real-world policy problems.
 
-I'm drawn to research that combines rigorous empirical analysis with tangible policy impact. Whether optimizing statistical models for federal healthcare evaluation, designing behavior change interventions in Kenya, or building credit allocation models for smallholder farmers in India, I aim to translate data into decisions that improve lives.
+I am drawn to research that combines rigorous empirical analysis with tangible policy impact. Whether optimizing statistical models for federal healthcare evaluation, designing program evaluation framework for countywide economic development programs, or designing behavior change interventions, I aim to translate data into decisions that improve lives.
 
 ### Featured Projects
+- [**Drought and Groundwater Data Visualization tool, India**](https://rushikeshay.github.io/work/drought-tracker/)
+- [**What H.R. 1 means for Medicaid and SNAP in Cook County**](https://rushikeshay.github.io/work/hr1-cook/)
 - [**Tax Increment Financing (TIF) districts analysis for Cook County, Illinois**](https://rushikeshay.github.io/tif-districts-analysis-ccao-project/)
-- [**Travel Journal Web App**](https://gondan-diaries.onrender.com/)
-- [**Data Visualization & Interactive Dashboards**](https://rushikeshay.github.io/protests/index.html)
-- [**Environmental Economics & Program Evaluation**](https://rushikeshay.github.io/Kenya_paper.pdf) 
-- [**Policy Design & Analysis**](https://rushikeshay.github.io/Agri_credit.pdf)
-- [**Geospatial Analysis & Predictive Modeling**](https://rushikeshay.github.io/Aravalli-Article/)
+- [**Global Protest Tracker**](https://rushikeshay.github.io/protests/index.html)
+- [**Evaluating Kenya's Feed-in-Tarrif Renewable Energy Policy**](https://rushikeshay.github.io/Kenya_paper.pdf) 
 
 *Click on any project category to explore my work*
 
